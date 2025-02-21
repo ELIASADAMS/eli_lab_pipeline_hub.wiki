@@ -9,6 +9,6 @@ Found a bug? Have a suggestion?  Submit an issue or pull request to the [Add-on'
 
 **Credits:**
 
-This add-on was developed to improve workflow efficiency within the eli_lab Pipeline Hub.
+This add-on was developed by Minin Ilya (Eli) to improve workflow efficiency within the eli_lab Pipeline Hub.
 
 *Special thanks to the Blender community for their extensive documentation and support.*
