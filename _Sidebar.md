@@ -7,7 +7,7 @@
 ***
    *   **eli_lab Pipeline Hub Features**
         *   [Asset Management](elph_features)
-        *   [Scene Setup](elph_features)
+        *   [Scene Setup](elph_scenesetup)
         *   [Linked Libraries](elph_features)
         *   [Lighting & Rendering](elph_features)
         *   [Data Export & Versioning](elph_features)
