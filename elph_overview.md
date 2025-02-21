@@ -1,8 +1,8 @@
-# Performance Optimization Add-on for Blender
+# eli_lab Pipeline Hub for Blender
 
 **Overview:**
 
-eli_lab Pipeline Hub is designed to improve the performance and stability of Blender scenes within the ELI Lab pipeline. It provides tools for cleaning up unused data, reducing mesh complexity, and monitoring resource usage.  By using this add-on, artists can create more complex scenes without experiencing slowdowns or crashes.
+eli_lab Pipeline Hub is designed to improve the performance and stability of Blender scenes within the eli_lab Pipeline. It provides tools for cleaning up unused data, reducing mesh complexity, and monitoring resource usage.  By using this add-on, artists can create more complex scenes without experiencing slowdowns or crashes.
 
 **Key Features:**
 
