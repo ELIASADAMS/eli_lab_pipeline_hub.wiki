@@ -4,6 +4,8 @@ This page provides a general guide to using the eli_lab Pipeline Hub. For detail
 
 **General Workflow:**
 
+It can be found in the 3D Viewport's sidebar (press `N` to toggle the sidebar).
+
 The eli_lab Pipeline Hub is designed to support a typical content creation workflow in Blender.  The steps below outline a common approach:
 
 1.  **Project Setup:** Create or load a project using the [Project Presets](elph_projectpresets) feature.  This will configure Blender with the appropriate settings and file structure for your project type.
