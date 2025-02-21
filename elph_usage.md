@@ -1,4 +1,4 @@
-# eli_lab Pipeline Hub Usage
+# Usage
 
 This page provides a general guide to using the eli_lab Pipeline Hub. For detailed information about specific features, please see the [eli_lab Pipeline Hub Features](elph_features) page.
 
