@@ -4,8 +4,8 @@
         *   [Installation](elph_installation)
         *   [Usage](elph_usage)
         *   [Troubleshooting](elph_troubleshooting)
-***
-   *   **Features**
+*   **Features**
+    *   [Structure](elph_structure)
         *   [Asset Management](elph_assetmanagement)
         *   [Scene Setup](elph_scenesetup)
         *   [Linked Libraries](elph_linkedlibraries)
