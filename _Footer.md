@@ -5,7 +5,7 @@
 
 **Contribute:**
 
-Found a bug? Have a suggestion?  Submit an issue or pull request to the [Repository](https://github.com/ELIASADAMS/eli_lab_pipeline_hub.git).
+Found a bug? Have a suggestion?  Submit an issue or pull request to [Repository](https://github.com/ELIASADAMS/eli_lab_pipeline_hub.git).
 
 **Credits:**
 
