@@ -1,4 +1,4 @@
-# eli_lab Pipeline Hub Overview
+# Overview
 
 This page provides overview of the eli_lab Pipeline Hub.
 
