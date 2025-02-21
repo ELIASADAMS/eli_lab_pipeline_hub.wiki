@@ -1,4 +1,4 @@
-# eli_lab Pipeline Hub Troubleshooting
+# Troubleshooting
 
 This page lists common issues and solutions for the **eli_lab Pipeline Hub**.
 
