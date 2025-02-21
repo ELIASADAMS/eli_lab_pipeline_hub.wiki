@@ -1,6 +1,6 @@
 **Related Resources:**
 
-*   [eli_lab Pipeline Hub Add-on](https://github.com/ELIASADAMS/eli_lab_pipeline_hub.git/releases) -  View the full source code on GitHub.
+*   [eli_lab Pipeline Hub Add-on](https://github.com/ELIASADAMS/eli_lab_pipeline_hub.git/releases/) -  View the full source code on GitHub.
 *   [Blender API Documentation](https://docs.blender.org/api/current/) - Official Blender Python API reference.
 
 **Contribute:**
