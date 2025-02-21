@@ -1,18 +1,33 @@
-# eli_lab Pipeline Hub for Blender
+# eli_lab Pipeline Hub Overview
 
-**Overview:**
+This page provides overview of the eli_lab Pipeline Hub.
 
-eli_lab Pipeline Hub is designed to improve the performance and stability of Blender scenes within the eli_lab Pipeline. It provides tools for cleaning up unused data, reducing mesh complexity, and monitoring resource usage.  By using this add-on, artists can create more complex scenes without experiencing slowdowns or crashes.
+**What is the eli_lab Pipeline Hub?**
 
-**Key Features:**
+The eli_lab Pipeline Hub is a comprehensive collection of tools, scripts, and workflows designed to streamline and standardize the content creation process within the ELI Lab. It aims to improve efficiency, collaboration, and consistency across projects.
 
-**Benefits:**
+**Key Benefits:**
 
-*   Improved Blender performance and responsiveness.
-*   Reduced file sizes.
-*   Enhanced stability (fewer crashes).
-*   Simplified scene management.
-*   Better understanding of resource usage.
+*   
+
+**Features:**
+
+The eli_lab Pipeline Hub includes the following key features (see [Features](elph_features) for more details):
+
+*   Asset Management
+*   Scene Setup
+*   Linked Libraries
+*   Lighting & Rendering
+*   Data Export & Versioning
+*   Scene Management
+*   Render Management
+*   Task Automation
+*   Performance Optimization
+*   Project Presets
+
+**Target Audience:**
+
+artists, animators, technical artists?
 
 **Supported Blender Versions:**
 
