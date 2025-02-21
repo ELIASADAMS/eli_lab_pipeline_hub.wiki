@@ -6,10 +6,6 @@ eli_lab Pipeline Hub is designed to improve the performance and stability of Ble
 
 **Key Features:**
 
-*   **Cleanup Unused Data:** Removes orphaned data blocks (materials, textures, meshes, etc.) that can accumulate in Blender files and increase file size and memory usage.
-*   **Merge by Distance:** Reduces mesh complexity by merging vertices that are close together within a specified distance. This can significantly reduce the number of vertices in a scene, improving performance, especially when working with imported or scanned models.
-*   **Resource Monitoring:** Displays real-time information about memory usage, CPU utilization, and frame rate. This allows artists to identify bottlenecks and optimize their scenes accordingly.
-
 **Benefits:**
 
 *   Improved Blender performance and responsiveness.
