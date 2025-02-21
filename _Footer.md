@@ -1,5 +1,3 @@
----
-
 **Related Resources:**
 
 *   [eli_lab Pipeline Hub Add-on](https://github.com/ELIASADAMS/eli_lab_pipeline_hub.git/releases) -  View the full source code on GitHub.
