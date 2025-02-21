@@ -1,4 +1,4 @@
-# eli_lab Pipeline Hub Installation
+# Installation
 
 This guide provides step-by-step instructions for installing eli_lab Pipeline Hub in Blender.
 
