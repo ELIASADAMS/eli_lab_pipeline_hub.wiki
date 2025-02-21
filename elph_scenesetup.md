@@ -1,9 +1,5 @@
 # Scene Setup
 
-This page describes the Scene Setup feature within the eli_lab Pipeline Hub. This feature helps artists quickly and efficiently create and organize their Blender scenes, ensuring consistency and streamlining the workflow.
-
-**Overview:**
-
 The Scene Setup tools in the eli_lab Pipeline Hub provide a standardized way to create and organize Blender scenes. This includes tools for:
 
 *   **Creating Scene Templates:** Quickly generate pre-configured scene structures based on project requirements.
