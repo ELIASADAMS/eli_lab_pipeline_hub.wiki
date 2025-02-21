@@ -2,6 +2,7 @@
 
 *   [eli_lab Pipeline Hub](https://github.com/ELIASADAMS/eli_lab_pipeline_hub.git) -  View the full source code on GitHub.
 *   [Blender API Documentation](https://docs.blender.org/api/current/) - Official Blender Python API reference.
+*   [Blender Manual](https://docs.blender.org/manual/en/latest/) - Official Blender manual, covering all aspects of the software.
 
 **Contribute:**
 
