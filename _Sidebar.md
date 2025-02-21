@@ -1,6 +1,6 @@
 #    [Home](Home)
 *   **How to start**
-    *   [eli_lab Pipeline Hub Overview](elph_overview)
+    *   [Overview](elph_overview)
         *   [Installation](elph_installation)
         *   [Usage](elph_usage)
         *   [Troubleshooting](elph_troubleshooting)
