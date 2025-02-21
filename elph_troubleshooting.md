@@ -1,6 +1,6 @@
-# eli_lab Pipeline Hub Add-on Troubleshooting
+# eli_lab Pipeline Hub Troubleshooting
 
-This page lists common issues and solutions for the **eli_lab Pipeline Hub** add-on.
+This page lists common issues and solutions for the **eli_lab Pipeline Hub**.
 
 **1. Add-on Not Showing Up in the Add-ons List:**
 
