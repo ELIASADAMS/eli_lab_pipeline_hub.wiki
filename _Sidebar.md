@@ -4,7 +4,7 @@
         *   [Installation](elph_installation)
         *   [Usage](elph_usage)
         *   [Troubleshooting](elph_troubleshooting)
-    *   **eli_lab Pipeline Hub Features**
+   *   **eli_lab Pipeline Hub Features**
         *   [Asset Management](elph_features)
         *   [Scene Setup](elph_features)
         *   [Linked Libraries](elph_features)
